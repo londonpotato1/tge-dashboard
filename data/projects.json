@@ -1,7 +1,7 @@
 {
   "meta": {
     "live": {
-      "batch_ts": "2026-12-08T22:59:24+00:00",
+      "batch_ts": "2026-12-09T07:34:23+00:00",
       "source": "polymarket-gamma + coingecko",
       "partial_failure": false
     },
@@ -109,7 +109,7 @@
               "closed": true
             }
           ],
-          "pulled_at": "2026-12-08T22:59:22+00:00",
+          "pulled_at": "2026-12-09T07:34:22+00:00",
           "error": null,
           "resolution_summary": "FDV ≥ $800M resolved Yes"
         }
@@ -120,11 +120,11 @@
           "contract": null,
           "chain": null
         },
-        "current_price_usd": 0.616636,
-        "current_fdv_usd": 616483538,
-        "volume_24h_usd": 1409606,
+        "current_price_usd": 0.61292,
+        "current_fdv_usd": 612919987,
+        "volume_24h_usd": 1541428,
         "source": "coingecko",
-        "pulled_at": "2026-12-08T22:59:24+00:00",
+        "pulled_at": "2026-12-09T07:34:23+00:00",
         "error": null,
         "consecutive_fail_count": 0
       }
@@ -160,12 +160,12 @@
         },
         "live": {
           "event_status": "active",
-          "event_volume24hr_usd": 30109.594311,
+          "event_volume24hr_usd": 8505.563831,
           "markets": [
             {
               "threshold_label": "$100M",
               "threshold_usd": 100000000.0,
-              "yes_price": 0.9815,
+              "yes_price": 0.981,
               "last_traded": 0.982,
               "closed": false
             },
@@ -186,7 +186,7 @@
             {
               "threshold_label": "$500M",
               "threshold_usd": 500000000.0,
-              "yes_price": 0.865,
+              "yes_price": 0.86,
               "last_traded": 0.86,
               "closed": false
             },
@@ -194,53 +194,53 @@
               "threshold_label": "$800M",
               "threshold_usd": 800000000.0,
               "yes_price": 0.615,
-              "last_traded": 0.62,
+              "last_traded": 0.61,
               "closed": false
             },
             {
               "threshold_label": "$1B",
               "threshold_usd": 1000000000.0,
               "yes_price": 0.365,
-              "last_traded": 0.37,
+              "last_traded": 0.36,
               "closed": false
             },
             {
               "threshold_label": "$1.5B",
               "threshold_usd": 1500000000.0,
-              "yes_price": 0.165,
+              "yes_price": 0.135,
               "last_traded": 0.16,
               "closed": false
             },
             {
               "threshold_label": "$2B",
               "threshold_usd": 2000000000.0,
-              "yes_price": 0.0835,
+              "yes_price": 0.0825,
               "last_traded": 0.095,
               "closed": false
             },
             {
               "threshold_label": "$3B",
               "threshold_usd": 3000000000.0,
-              "yes_price": 0.0295,
+              "yes_price": 0.0305,
               "last_traded": 0.042,
               "closed": false
             },
             {
               "threshold_label": "$4B",
               "threshold_usd": 4000000000.0,
-              "yes_price": 0.0185,
-              "last_traded": 0.022,
+              "yes_price": 0.02,
+              "last_traded": 0.02,
               "closed": false
             },
             {
               "threshold_label": "$5B",
               "threshold_usd": 5000000000.0,
-              "yes_price": 0.0115,
-              "last_traded": 0.006,
+              "yes_price": 0.0095,
+              "last_traded": 0.009,
               "closed": false
             }
           ],
-          "pulled_at": "2026-12-08T22:59:22+00:00",
+          "pulled_at": "2026-12-09T07:34:22+00:00",
           "error": null,
           "resolution_summary": null
         }
@@ -336,7 +336,7 @@
               "closed": true
             }
           ],
-          "pulled_at": "2026-12-08T22:59:22+00:00",
+          "pulled_at": "2026-12-09T07:34:22+00:00",
           "error": null,
           "resolution_summary": "FDV ≥ $100M resolved Yes"
         }
@@ -347,11 +347,11 @@
           "contract": null,
           "chain": null
         },
-        "current_price_usd": 0.03712784,
-        "current_fdv_usd": 37135874,
-        "volume_24h_usd": 2429962,
+        "current_price_usd": 0.03898878,
+        "current_fdv_usd": 38988777,
+        "volume_24h_usd": 3910581,
         "source": "coingecko",
-        "pulled_at": "2026-12-08T22:59:24+00:00",
+        "pulled_at": "2026-12-09T07:34:23+00:00",
         "error": null,
         "consecutive_fail_count": 0
       }
@@ -488,7 +488,7 @@
               "closed": true
             }
           ],
-          "pulled_at": "2026-12-08T22:59:23+00:00",
+          "pulled_at": "2026-12-09T07:34:22+00:00",
           "error": null,
           "resolution_summary": "FDV ≥ $1B resolved Yes"
         }
@@ -499,11 +499,11 @@
           "contract": null,
           "chain": "arbitrum"
         },
-        "current_price_usd": 0.999258,
-        "current_fdv_usd": 125347323,
-        "volume_24h_usd": 3611631,
+        "current_price_usd": 0.999343,
+        "current_fdv_usd": 125357234,
+        "volume_24h_usd": 3609788,
         "source": "coingecko",
-        "pulled_at": "2026-12-08T22:59:24+00:00",
+        "pulled_at": "2026-12-09T07:34:23+00:00",
         "error": null,
         "consecutive_fail_count": 0
       }
@@ -605,7 +605,7 @@
               "closed": true
             }
           ],
-          "pulled_at": "2026-12-08T22:59:23+00:00",
+          "pulled_at": "2026-12-09T07:34:22+00:00",
           "error": null,
           "resolution_summary": "FDV ≥ $150M resolved Yes"
         }
@@ -694,7 +694,7 @@
               "closed": true
             }
           ],
-          "pulled_at": "2026-12-08T22:59:23+00:00",
+          "pulled_at": "2026-12-09T07:34:22+00:00",
           "error": null,
           "resolution_summary": "FDV ≥ $150M resolved Yes"
         }
@@ -705,11 +705,11 @@
           "contract": null,
           "chain": null
         },
-        "current_price_usd": 0.0236837,
-        "current_fdv_usd": 23683343,
-        "volume_24h_usd": 4321696,
+        "current_price_usd": 0.02506971,
+        "current_fdv_usd": 25069678,
+        "volume_24h_usd": 5508969,
         "source": "coingecko",
-        "pulled_at": "2026-12-08T22:59:24+00:00",
+        "pulled_at": "2026-12-09T07:34:23+00:00",
         "error": null,
         "consecutive_fail_count": 0
       }
@@ -745,13 +745,13 @@
         },
         "live": {
           "event_status": "active",
-          "event_volume24hr_usd": 4992.08169,
+          "event_volume24hr_usd": 4916.7716900000005,
           "markets": [
             {
               "threshold_label": "$100M",
               "threshold_usd": 100000000.0,
-              "yes_price": 0.049,
-              "last_traded": 0.036,
+              "yes_price": 0.0485,
+              "last_traded": 0.039,
               "closed": false
             },
             {
@@ -764,7 +764,7 @@
             {
               "threshold_label": "$500M",
               "threshold_usd": 500000000.0,
-              "yes_price": 0.0375,
+              "yes_price": 0.0405,
               "last_traded": 0.039,
               "closed": false
             },
@@ -772,25 +772,25 @@
               "threshold_label": "$1B",
               "threshold_usd": 1000000000.0,
               "yes_price": 0.0265,
-              "last_traded": 0.06,
+              "last_traded": 0.034,
               "closed": false
             },
             {
               "threshold_label": "$2B",
               "threshold_usd": 2000000000.0,
               "yes_price": 0.01,
-              "last_traded": 0.017,
+              "last_traded": 0.011,
               "closed": false
             },
             {
               "threshold_label": "$3B",
               "threshold_usd": 3000000000.0,
-              "yes_price": 0.0115,
+              "yes_price": 0.0125,
               "last_traded": 0.024,
               "closed": false
             }
           ],
-          "pulled_at": "2026-12-08T22:59:23+00:00",
+          "pulled_at": "2026-12-09T07:34:22+00:00",
           "error": null,
           "resolution_summary": null
         }
@@ -928,7 +928,7 @@
               "closed": true
             }
           ],
-          "pulled_at": "2026-12-08T22:59:24+00:00",
+          "pulled_at": "2026-12-09T07:34:23+00:00",
           "error": null,
           "resolution_summary": "FDV ≥ $250M resolved Yes"
         }
@@ -1003,7 +1003,7 @@
               "closed": true
             }
           ],
-          "pulled_at": "2026-12-08T22:59:24+00:00",
+          "pulled_at": "2026-12-09T07:34:23+00:00",
           "error": null,
           "resolution_summary": "all thresholds resolved No"
         }
@@ -1014,11 +1014,11 @@
           "contract": null,
           "chain": null
         },
-        "current_price_usd": 0.01140977,
-        "current_fdv_usd": 7133198,
-        "volume_24h_usd": 7232.2,
+        "current_price_usd": 0.01134207,
+        "current_fdv_usd": 7091096,
+        "volume_24h_usd": 7470.16,
         "source": "coingecko",
-        "pulled_at": "2026-12-08T22:59:24+00:00",
+        "pulled_at": "2026-12-09T07:34:23+00:00",
         "error": null,
         "consecutive_fail_count": 0
       }
@@ -1054,12 +1054,12 @@
         },
         "live": {
           "event_status": "active",
-          "event_volume24hr_usd": null,
+          "event_volume24hr_usd": 5,
           "markets": [
             {
               "threshold_label": "$50M",
               "threshold_usd": 50000000.0,
-              "yes_price": 0.555,
+              "yes_price": 0.615,
               "last_traded": 0.59,
               "closed": false
             },
@@ -1073,7 +1073,7 @@
             {
               "threshold_label": "$200M",
               "threshold_usd": 200000000.0,
-              "yes_price": 0.395,
+              "yes_price": 0.405,
               "last_traded": 0.49,
               "closed": false
             },
@@ -1092,7 +1092,7 @@
               "closed": false
             }
           ],
-          "pulled_at": "2026-12-08T22:59:24+00:00",
+          "pulled_at": "2026-12-09T07:34:23+00:00",
           "error": null,
           "resolution_summary": null
         }
